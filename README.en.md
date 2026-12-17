@@ -43,19 +43,15 @@ I also collaborate on web development projects, mainly using **Laravel** and **V
 ### 🌐 Languages and formats
 
 <p align="left">
-  <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=php,javascript,python,bash,powershell,html,css,json,yaml&theme=dark&titles=true&perline=9"
-    alt="PHP, JavaScript, Python, Bash, PowerShell, HTML, CSS, JSON and YAML"
-  />
-</p>
-
-### ⚙️ Frameworks and libraries
-
-<p align="left">
-  <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=laravel,vuejs,tailwindcss,vuetify&theme=dark&titles=true&perline=4"
-    alt="Laravel, Vue.js, Tailwind CSS and Vuetify"
-  />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML" />
 </p>
 
 ### 🗄️ Databases and cloud services
