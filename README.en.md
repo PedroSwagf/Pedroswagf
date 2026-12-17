@@ -57,28 +57,33 @@ I also collaborate on web development projects, mainly using **Laravel** and **V
 ### 🗄️ Databases and cloud services
 
 <p align="left">
-  <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=mysql,postgresql,sqlite,mongodb,azure&theme=dark&titles=true&perline=5"
-    alt="MySQL, PostgreSQL, SQLite, MongoDB and Microsoft Azure"
-  />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge" alt="Microsoft Azure" />
 </p>
 
 ### ⚡ Runtime and build tools
 
 <p align="left">
-  <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,npm,vite,composer&theme=dark&titles=true&perline=4"
-    alt="Node.js, npm, Vite and Composer"
-  />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer" />
 </p>
 
 ### 🛠️ DevOps, systems and version control
 
 <p align="left">
-  <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=docker,ansible,linux,ubuntu,git,github,azure,githubactions&theme=dark&titles=true&perline=8"
-    alt="Docker, Ansible, Linux, Ubuntu, Git, GitHub, Microsoft Azure and GitHub Actions"
-  />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ---
